@@ -40,7 +40,7 @@ public class Example {
 
         try (OutputStream out = new FileOutputStream(ttlFile)) {
             Rio.write(model, out, RDFFormat.TURTLE);
-            System.out.println("💾 Saved " + model.size() + " triples to: " + ttlFile.getAbsolutePath());
+            System.out.println(" Saved " + model.size() + " triples to: " + ttlFile.getAbsolutePath());
         } catch (FileNotFoundException e) {
             throw new RuntimeException(e);
         } catch (IOException e) {
